@@ -1,0 +1,26 @@
+package:
+  name: webmcp
+  build:
+    strict: true
+  dependencies:
+    - aff
+    - aff-promise
+    - argonaut-core
+    - effect
+    - js-abort-controller
+    - maybe
+    - nullable
+    - prelude
+    - record
+    - web-html
+  test:
+    strict: true
+    main: Test.Main
+    dependencies:
+      - either
+      - refs
+      - spec
+      - spec-node
+workspace:
+  packageSet:
+    registry: 88.0.0
